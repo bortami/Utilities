@@ -207,6 +207,4 @@ Recommended practice:
 
 ---
 
-## 12) License / Attribution
 
-Internal tooling for client verification. Use only with client authorization. Replace the default `USER_AGENT` contact with your own.
